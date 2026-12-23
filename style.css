@@ -123,6 +123,7 @@ figcaption {
     height: 230px;
     padding-left: 32px;
     padding-right: 30px;
+    padding-top: 9px;
 }
 
 #right-drawer:hover {
