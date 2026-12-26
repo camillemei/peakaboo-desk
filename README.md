@@ -1,4 +1,5 @@
-PEAKABOO DESK OVERVIEW
+--PEAKABOO DESK--
+OVERVIEW
 This peekaboo-drawer desk captures highlights and keepsakes of the year and was made as a 2026 gift for a loved one.
 
 FEATURES
