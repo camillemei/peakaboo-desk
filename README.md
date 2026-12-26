@@ -1,8 +1,11 @@
 --PEAKABOO DESK--
+
 OVERVIEW
+
 This peekaboo-drawer desk captures highlights and keepsakes of the year and was made as a 2026 gift for a loved one.
 
 FEATURES
+
 Four interactive drawers
 - Top: favorite trips of the year
 - Left: first picture of the year and favorite song
